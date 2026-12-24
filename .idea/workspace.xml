@@ -5,10 +5,16 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0bd175b9-4ddd-46a7-b8f9-f93c54592a49" name="Changes" comment="JUC代码提交">
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/base0311/CompletableFutureDemo.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/base0311/TaskFailDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/kotlinc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/threadpool/ThreadPoolBase.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/threadpool/ThreadPoolDemo.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/jarRepositories.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/base0311/CustomThreadPoolHandleTask.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/org/example/base0311/CustomThreadPoolHandleTask.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/org/example/base0311/TaskFailDemo.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/org/example/base0311/TaskFailDemo.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/org/example/common/entity/User.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/org/example/common/entity/User.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -24,6 +30,7 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Interface" />
+        <option value="Kotlin Class" />
         <option value="Class" />
       </list>
     </option>
@@ -37,12 +44,12 @@
     &quot;assignee&quot;: &quot;leslie06&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/leslie06/thread_study.git&quot;,
-    &quot;accountId&quot;: &quot;66e93fef-22be-42e4-bf5c-c59af664f634&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/leslie06/thread_study.git",
+    "accountId": "ed448cad-05ae-4b7c-9945-15e6aec22918"
   }
-}</component>
+}]]></component>
   <component name="MavenImportPreferences">
     <option name="generalSettings">
       <MavenGeneralSettings>
@@ -87,6 +94,8 @@
     "Application.TestAtomicIncrementDemo.executor": "Run",
     "Application.TestIncrementDemo.executor": "Run",
     "Application.TestSynchronizedIncrementDemo.executor": "Run",
+    "Application.ThreadPoolDemo (1).executor": "Run",
+    "Application.ThreadPoolDemo.executor": "Debug",
     "Application.ThreadPoolHandleTask.executor": "Run",
     "Application.TicketDemo.executor": "Run",
     "Application.TwoThreadSum.executor": "Run",
@@ -98,16 +107,17 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "/Users/kangyu/project/thread_study",
     "project.structure.last.edited": "Modules",
     "project.structure.proportion": "0.15",
     "project.structure.side.proportion": "0.52988505",
-    "settings.editor.selected.configurable": "project.propCompiler"
+    "settings.editor.selected.configurable": "MavenSettings"
   }
 }]]></component>
-  <component name="RunManager" selected="Application.TaskFailDemo">
+  <component name="RunManager" selected="Application.ThreadPoolDemo">
     <configuration name="CompletableFutureDemo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="org.example.base0311.CompletableFutureDemo" />
       <module name="demo" />
@@ -134,19 +144,6 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ProcessComputeIfAbsentDemo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="org.example.base0311.ProcessComputeIfAbsentDemo" />
-      <module name="demo" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="org.example.base0311.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <configuration name="TaskFailDemo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="org.example.base0311.TaskFailDemo" />
       <module name="demo" />
@@ -160,12 +157,38 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ThreadPoolHandleTask" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="org.example.base0311.ThreadPoolHandleTask" />
+    <configuration name="ThreadPoolBase" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.example.threadpool.ThreadPoolBase" />
       <module name="demo" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="org.example.base0311.*" />
+          <option name="PATTERN" value="org.example.threadpool.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ThreadPoolBase" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.example.threadpool.ThreadPoolBase" />
+      <module name="demo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.threadpool.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ThreadPoolDemo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.example.threadpool.ThreadPoolDemo" />
+      <module name="demo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.threadpool.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -184,11 +207,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.ThreadPoolDemo" />
+        <item itemvalue="Application.ThreadPoolBase" />
+        <item itemvalue="Application.ThreadPoolBase" />
         <item itemvalue="Application.TaskFailDemo" />
         <item itemvalue="Application.CompletableFutureDemo" />
-        <item itemvalue="Application.CustomThreadPoolHandleTask" />
-        <item itemvalue="Application.ThreadPoolHandleTask" />
-        <item itemvalue="Application.ProcessComputeIfAbsentDemo" />
       </list>
     </recent_temporary>
   </component>
