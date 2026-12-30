@@ -1,0 +1,21 @@
+server:
+  address: 127.0.0.1          # 只允许本机访问
+  port: 8080
+  tomcat:
+    threads:
+      max: 20                 # 故意调小，方便演示 Tomcat 线程被占满
+
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    # ====== 改成你自己的本地数据库 ======
+    url: jdbc:mysql://localhost:3306/test?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Shanghai
+    username: root
+    password: 123456
+
+    hikari:
+      pool-name: demo-pool
+      maximum-pool-size: 3            # 最多 3 个连接，方便占满
+      minimum-idle: 3
+      connection-timeout: 30000       # 借不到连接最多等 30 秒（默认也是 30 秒）
+      leak-detection-threshold: 5000  # 借出超过 5 秒，打印借连接处的堆栈（默认 0，不检测）
