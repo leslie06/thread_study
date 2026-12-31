@@ -5,70 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0bd175b9-4ddd-46a7-b8f9-f93c54592a49" name="Changes" comment="JUC代码提交">
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/bugExample/DeadlockDemo.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/bugExample/connectionPool/ConnectionPoolDemoController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/bugExample/connectionPool/ConnectionPoolDemoService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/threadpool/CompletableFutureDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/threadpool/ProductDemo.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/Main.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/base0311/BankAccount.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/base0311/CallableDemo.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/base0311/CompletableFutureDemo.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/base0311/ComputeIfAbsentDemo.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/base0311/CounterDemo.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/base0311/CustomThreadPoolHandleTask.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/base0311/GetThenPutDemo.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/base0311/OddEvenPrint.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/base0311/OnceDemo.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/base0311/OversellDemo.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/base0311/ProcessComputeIfAbsentDemo.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/base0311/Processor.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/base0311/ProcessorGetPutDemo.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/base0311/ProcessorPutIfAbsentDemo.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/base0311/PutIfAbsentDemo.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/base0311/SafeCounter.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/base0311/TaskFailDemo.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/base0311/TaskRunner.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/base0311/ThreadPoolHandleTask.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/base0311/TicketDemo.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/base0311/TwoThreadSum.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/base0311/UnsafeListDemo.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/callable/CallableDemo.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/callable/TaskWithResult.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/common/entity/User.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/daemon/SimpleDaemons.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/intGenerator/AtomicEvenGenerator.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/intGenerator/EvenChecker.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/intGenerator/EvenGenerator.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/intGenerator/IntGenerator.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/intGenerator/MutexEvenGenerator.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/intGenerator/SynchronizedEvenGenerator.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/juc/countDownLatch/CountDownLatchDemo.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/juc/cyclicBarrier/CyclicBarrierDemo.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/juc/raceConditions/TestAtomicIncrement.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/juc/raceConditions/TestAtomicIncrementDemo.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/juc/raceConditions/TestIncrement.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/juc/raceConditions/TestIncrementDemo.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/juc/raceConditions/TestSynchronizedIncrement.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/juc/raceConditions/TestSynchronizedIncrementDemo.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/juc/semaphore/SemaphoreDemo.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/liftOff/BasicThreads.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/liftOff/CachedThreadPool.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/liftOff/FixThreadPool.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/liftOff/LiftOff.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/liftOff/MainThread.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/liftOff/MoreBasicThreads.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/liftOff/SingleThreadPool.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/liftOff/SleepingTask.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/priority/SimplePriorities.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/threadlocal/Accessor.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/threadlocal/SecurityInterceptor$UserService.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/threadlocal/SecurityInterceptor.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/threadlocal/ThreadLocalVariableHolder$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/threadlocal/ThreadLocalVariableHolder.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/threadlocal/UserContextHolder.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/threadpool/ThreadPoolBase.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/org/example/threadpool/ThreadPoolDemo.class" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -173,7 +112,7 @@
     "settings.editor.selected.configurable": "MavenSettings"
   }
 }]]></component>
-  <component name="RunManager" selected="Application.ThreadStudyApplication">
+  <component name="RunManager" selected="Application.ProductDemo">
     <configuration name="DeadlockDemo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="org.example.bugExample.DeadlockDemo" />
       <module name="demo" />
@@ -187,12 +126,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="TaskFailDemo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="org.example.base0311.TaskFailDemo" />
+    <configuration name="ProductDemo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.example.threadpool.ProductDemo" />
       <module name="demo" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="org.example.base0311.*" />
+          <option name="PATTERN" value="org.example.threadpool.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -263,10 +202,10 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.ProductDemo" />
         <item itemvalue="Application.ThreadStudyApplication" />
         <item itemvalue="Application.DeadlockDemo" />
         <item itemvalue="Application.ThreadPoolDemo" />
-        <item itemvalue="Application.ThreadPoolBase" />
         <item itemvalue="Application.ThreadPoolBase" />
       </list>
     </recent_temporary>
